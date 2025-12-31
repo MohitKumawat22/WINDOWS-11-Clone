@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background video of windows 11 -->
+    <section class="bloomcontainer">
+        <video autoplay muted class="bloomanimation">
+            <source src="video.webm" type="video/webm">
+        </video>
+    </section>
+
+    <!-- Taskbar -->
+    <nav class="taskbar">
+        <img class="icon windowicon" src="windowicon.webp" alt="">
+
+        <!-- Start menu -->
+        <aside class="startmenu">
+            <div class="searchbarstartmenu">
+                <img class="sicon" src="icons8-search-100.svg" alt="">
+                <p class="searchbartext">Search for apps, settings and documents</p>
+            </div>
+
+            <!-- Pinned section -->
+            <section class="pinned">
+                <p class="startmenutextmain">Pinned</p>
+                <div class="allapspinned">
+                    <p>All apps</p>
+                    <img class="pinnedarrow" src="down arrow.svg" alt="">
+                </div>
+                <div class="pinneditems">
+                    <article class="startmenupinned">
+                        <img class="startmenupinnedimg" src="calculator.png" alt="">
+                        <p class="pinnedinsidetext">Calculator</p>
+                    </article>
+                    <article class="startmenupinned">
+                        <img class="startmenupinnedimg" src="clock.svg" alt="">
+                        <p class="pinnedinsidetext">Clock</p>
+                    </article>
+                    <article class="startmenupinned">
+                        <img class="startmenupinnedimg" src="calender.png" alt="">
+                        <p class="pinnedinsidetext">Calendar</p>
+                    </article>
+                    <article class="startmenupinned">
+                        <img class="startmenupinnedimg" src="photos.webp" alt="">
+                        <p class="pinnedinsidetext">Photos</p>
+                    </article>
+                    <article class="startmenupinned">
+                        <img class="startmenupinnedimg" src="Notepad.png" alt="">
+                        <p class="pinnedinsidetext">Notepad</p>
+                    </article>
+                    <article class="startmenupinned">
+                        <img class="startmenupinnedimg" src="setting.png" alt="">
+                        <p class="pinnedinsidetext">Settings</p>
+                    </article>
+                    <article class="startmenupinned">
+                        <img class="startmenupinnedimg" src="Copilot-Logo.png" alt="">
+                        <p class="pinnedinsidetext">Copilot</p>
+                    </article>
+                    <article class="startmenupinned">
+                        <img class="startmenupinnedimg" src="Microsoft_Store_app_icon.png" alt="">
+                        <p class="pinnedinsidetext">Microsoft Store</p>
+                    </article>
+                    <article class="startmenupinned">
+                        <img class="startmenupinnedimg" src="chromeicon.png" alt="">
+                        <p class="pinnedinsidetext">Google Chrome</p>
+                    </article>
+                    <article class="startmenupinned">
+                        <img class="startmenupinnedimg" src="Microsoft_Edge_logo_(2019).png" alt="">
+                        <p class="pinnedinsidetext">Microsoft Edge</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Recommended section -->
+            <section class="recommend">
+                <p class="startmenutextmain">Recommended</p>
+                <div class="allapspinned morepinned">
+                    <p>More</p>
+                    <img class="pinnedarrow" src="down arrow.svg" alt="">
+                </div>
+            </section>
+
+            <!-- Microsoft account pop-up -->
+            <section class="microsofacc">
+                <img class="mslogo" src="microsoftlogo.webp" alt="">
+                <img class="mylogo logoin" src="codecreativelogo.png" alt="">
+                <p class="t mk"><strong>Mohit Kumawat</strong></p>
+                <p class="t gmai">mohitkumawat2209@gmail.com</p>
+                <p class="t mma">My Microsoft Account</p>
+                <div class="minic minic1">
+                    <img class="smallicon" src="Microsoft_365_(2022).svg.png" alt="">
+                    <p>Microsoft 365</p>
+                </div>
+                <div class="minic">
+                    <img class="smallicon" src="cloud.png" alt="">
+                    <p>Cloud Storage</p>
+                </div>
+            </section>
+
+            <!-- Start menu footer -->
+            <footer class="startmenufooter">
+                <div class="msacc">
+                    <img class="mylogo" src="codecreativelogo.png" alt="">
+                    <p class="textcc">Code Creative</p>
+                </div>
+                <a href="index.html">
+                    <img class="shutdownicon" src="shutdown icon.png" alt="">
+                </a>
+            </footer>
+        </aside>
+
+        <!-- Search button -->
+        <div class="searchbuttonbox">
+            <img class="Searchbutton" src="normalsearchbutton.png" alt="">
+            <img class="Searchbutton csearchbutton" src="colorsearchbutton.png" alt="">
+        </div>
+
+        <!-- Search menu -->
+        <section class="Searchmenu"></section>
+
+        <img class="icon" src="chromeicon.png" alt="">
+        <img class="icon" src="Microsoft_Edge_logo_(2019).png" alt="">
+        <img id="fileex" class="icon" src="file-explorer-folder-libraries-icon-18298.png" alt="">
+
+        <!-- Homepage content -->
+
+            <!-- <section class="homepage">
+                <div class="tophomeborder"></div>
+                <div class="bottomhomeborder"></div>
+                <div class="lefthomeborder"></div>
+                <div class="righthomeborder"></div>
+                <div class="topleftresize"></div>
+                <div class="toprightresize"></div>
+                <div class="bottomleftresize"></div>
+                <div class="bottomrightresize"></div>
+                <header class="homepagetitlebar">
+                    <img class="homebuttonimg" src="home button.webp" alt="">
+                    <p class="bold homepagetitletext">Home</p>
+                    <div class="crossbuttn1 homecross crossbuttn"></div>
+                    <div class="crossbuttn2 homecross crossbuttn"></div>
+                </header>
+                <div class="pcbuttonhover">
+                    <div class="plusbutton"></div>
+                <div class="plusbutton plusbutton1"></div>
+            </div>
+                <div class="actionbuttons">
+                    <div class="minusbuttondiv">
+                        <div class="minusbutton"></div>
+                    </div>
+                    <div class="minusbuttondiv">
+                        <div class="resizetabuttn"></div>
+                    </div>
+                    <div class="crossbuttondiv">
+                        <div class="crossbuttn1 crossbuttn"></div>
+                        <div class="crossbuttn2 crossbuttn"></div>
+                    </div>
+                </div>
+                <nav class="homepagetitlebarnav">
+                    <div class="homeadressbar">
+                        
+                    </div>
+                    <input  type="search" placeholder="Search Home" name="search" id="searchbarhomepage"><img class="searchiconhomepage" src="icons8-search-100.svg" alt="">
+                </nav>
+                <nav class="homepagetools"></nav>
+                <aside class="homepagesidebar"></aside>
+               
+                <main class="homepagecontent">
+                    <img class="temporary" src="Screenshot 2024-08-30 160020.png" alt="">
+                </main>
+                <footer class="homepagefooter">
+
+                </footer>
+            </section> -->
+        
+
+        <img class="icon" src="Microsoft_Store_app_icon.png" alt="">
+        <img class="icon" src="Copilot-Logo.png" alt="">
+        <img class="icon" src="Spotify_Primary_Logo_RGB_Green.png" alt="">
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
